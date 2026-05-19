@@ -1,0 +1,31 @@
+export const OFFRES_PARTICULIER = [
+  {
+    id: 'online',
+    titre: 'Formation en ligne',
+    description: 'Accédez à nos modules à votre rythme, depuis chez vous, sur la thématique de votre choix.',
+    points: ['Vidéos + supports téléchargeables', 'Exercices pratiques', 'Accès illimité 6 mois', "Communauté d'apprenants"],
+    format: 'En ligne',
+    featured: false,
+    badge: 'Flexible',
+    icon: 'Monitor',
+  },
+  {
+    id: 'solo',
+    titre: 'Session individuelle',
+    description: 'Une session dédiée avec un formateur expert, entièrement centrée sur vos objectifs.',
+    points: ['3h de formation personnalisée', 'Cas pratiques sur votre situation', 'Support inclus', '1 mois de suivi email'],
+    format: 'Visio ou présentiel',
+    featured: true,
+    badge: 'Le plus populaire',
+    icon: 'User',
+  },
+  {
+    id: 'parcours',
+    titre: 'Parcours complet',
+    description: 'Un parcours structuré pour maîtriser une thématique en profondeur et obtenir une attestation.',
+    points: ['3 à 5 sessions individuelles', 'Suivi personnalisé', 'Attestation de formation'],
+    format: 'Visio ou présentiel',
+    featured: false,
+    icon: 'GraduationCap',
+  },
+]

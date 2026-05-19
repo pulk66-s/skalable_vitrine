@@ -1,0 +1,33 @@
+export const TARIFS_PARTICULIER = [
+  {
+    id: 'decouverte',
+    nom: 'Découverte',
+    soustitre: 'Accès en ligne',
+    prix: '49€',
+    precision: 'Accès 30 jours',
+    items: ['1 module en ligne', 'Supports téléchargeables', 'Exercices pratiques', 'Forum communauté'],
+    featured: false,
+    cta: 'Commencer',
+  },
+  {
+    id: 'solo',
+    nom: 'Solo',
+    soustitre: 'Session individuelle',
+    prix: 'À partir de 199€',
+    precision: 'Session de 3h',
+    items: ['1 session avec formateur', 'Cas pratiques sur votre situation', 'Support inclus', '1 mois de suivi email'],
+    featured: true,
+    badge: 'Le plus choisi',
+    cta: 'Réserver',
+  },
+  {
+    id: 'parcours',
+    nom: 'Parcours',
+    soustitre: 'Formation complète',
+    prix: 'À partir de 499€',
+    precision: 'Parcours complet',
+    items: ['3 à 5 sessions individuelles', 'Suivi personnalisé', 'Attestation de formation', 'Paiement en 3× disponible'],
+    featured: false,
+    cta: 'Nous contacter',
+  },
+]
