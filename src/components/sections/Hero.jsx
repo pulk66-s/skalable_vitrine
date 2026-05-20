@@ -2,10 +2,10 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Building2, User } from 'lucide-react'
 
 const STATS = [
-  { value: '50+', label: 'Entreprises accompagnées' },
-  { value: '200+', label: 'Particuliers formés' },
   { value: '4', label: "Domaines d'expertise" },
-  { value: '100%', label: 'Applicable dès le lendemain' },
+  { value: '2', label: 'Formateurs experts' },
+  { value: '100%', label: 'Formations sur mesure' },
+  { value: 'FR', label: 'Basé en France' },
 ]
 
 const fadeUp = (delay = 0) => ({
@@ -166,21 +166,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.6 }}
-          className="mt-16 lg:mt-20 pt-8 border-t border-brand-border"
-        >
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {STATS.map(({ value, label }) => (
-              <div key={label}>
-                <p className="text-3xl md:text-4xl font-semibold text-white">{value}</p>
-                <p className="text-sm text-brand-muted mt-1 leading-snug">{label}</p>
-              </div>
-            ))}
-          </div>
-        </motion.div>
+
       </div>
     </div>
   )
