@@ -99,7 +99,7 @@ export const CONFIG = {
   email: 'contact@skalable.fr',
   emailEntreprise: 'entreprise@skalable.fr',
   emailParticulier: 'formation@skalable.fr',
-  linkedin: 'https://linkedin.com/company/skalable',
+  linkedin: 'https://www.linkedin.com/company/skalable-formation',
 }
 ```
 

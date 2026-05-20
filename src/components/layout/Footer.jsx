@@ -79,7 +79,7 @@ export default function Footer() {
           <div className="flex items-center gap-4 text-brand-subtle text-xs">
             <span>France — Données hébergées en Europe</span>
             <a
-              href="https://linkedin.com/company/skalable"
+              href="https://www.linkedin.com/company/skalable-formation"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-white transition-colors"
