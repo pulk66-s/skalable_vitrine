@@ -2,10 +2,10 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Building2, User } from 'lucide-react'
 
 const STATS = [
-  { value: '50+', label: 'Entreprises accompagnées' },
-  { value: '200+', label: 'Particuliers formés' },
   { value: '4', label: "Domaines d'expertise" },
-  { value: '100%', label: 'Applicable dès le lendemain' },
+  { value: '2', label: 'Formateurs experts' },
+  { value: '100%', label: 'Formations sur mesure' },
+  { value: 'FR', label: 'Basé en France' },
 ]
 
 const fadeUp = (delay = 0) => ({
