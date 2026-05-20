@@ -77,7 +77,7 @@ export default function APropos() {
             </ul>
 
             <a
-              href="https://linkedin.com/company/skalable"
+              href="https://linkedin.com/company/skalable-formation"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-brand-blue text-sm font-medium hover:text-brand-blue-light transition-colors"

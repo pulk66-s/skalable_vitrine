@@ -61,5 +61,5 @@ Skalable est une entreprise de formation tech et de services numériques basée 
 - **Email entreprise :** entreprise@skalable.fr
 - **Email particulier :** formation@skalable.fr
 - **Email général :** contact@skalable.fr
-- **LinkedIn :** /company/skalable
+- **LinkedIn :** /company/skalable-formation
 - **Zone :** France entière, présentiel ou distanciel
